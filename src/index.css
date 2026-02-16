@@ -1,0 +1,50 @@
+.navbar,
+.footer {
+    background-color: #2C3E50;
+}
+
+.copyright {
+    background-color: #1A252F;
+}
+
+.active {
+    background-color: #1ABC9C !important;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.starIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.starIcon::before,
+.starIcon::after {
+    content: "";
+    height: 4px;
+    width: 80px;
+    background-color: #fff;
+}
+
+.about {
+    background-color: #1ABC9C;
+    padding: 120px;
+}

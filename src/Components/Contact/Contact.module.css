@@ -1,0 +1,42 @@
+.contact {
+    padding: 120px 0;
+    color: #2C3E50;
+}
+
+.starIcon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding-bottom: 30px;
+}
+
+.starIcon::before,
+.starIcon::after {
+    content: "";
+    height: 4px;
+    width: 80px;
+    background-color: #2C3E50;
+}
+
+.labelHidden {
+    opacity: 0;
+    top: 0 ;
+    transition: all 0.3s ease;
+}
+
+.labelVisible {
+    opacity: 1;
+    top: -10px ;
+    transition: all 0.3s ease;
+    color: #1ABC9C;
+}
+
+.btn {
+    background-color: #1ABC9C;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+}
